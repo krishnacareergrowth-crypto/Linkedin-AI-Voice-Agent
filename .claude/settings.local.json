@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(start http://localhost:3000)",
+      "Bash(supabase --version:*)",
+      "Bash(npm install:*)",
+      "Bash(powershell -Command:*)",
+      "mcp__Apify__search-actors",
+      "mcp__Apify__fetch-actor-details",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "Bash(findstr:*)",
+      "Bash(netstat:*)",
+      "Bash(npx vite:*)",
+      "Bash(\"C:\\\\Users\\\\Krishna\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ngrok.exe\" http 3001)",
+      "Bash(\"C:\\\\Users\\\\Krishna\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ngrok.exe\" config add-authtoken 38ZIvCu5rTnTs7xSLSxazvoldr4_64sFiXZbcXf5xEyzPKcNa)",
+      "Bash(\"C:\\\\Users\\\\Krishna\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ngrok.exe\" http 3001 --log=stdout)",
+      "Bash(\"C:\\\\Users\\\\Krishna\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ngrok.exe\" update)",
+      "Bash(taskkill /F /PID 9728)",
+      "Bash(taskkill //F //PID 9728)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
